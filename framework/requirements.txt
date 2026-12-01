@@ -1,0 +1,6 @@
+# LangChain version of the Bosch product assistant (create the venv inside framework/)
+langchain==1.5.2
+langchain-openai==1.8.5
+pydantic==2.14.4
+pandas==3.1.1
+streamlit==1.67.0
