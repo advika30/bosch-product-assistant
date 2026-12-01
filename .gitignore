@@ -1,0 +1,26 @@
+# Python environments and bytecode
+**/.venv/
+**/__pycache__/
+*.py[cod]
+.DS_Store
+
+# Generated local catalog database and run telemetry
+framework/bosch_catalog.db
+framework/*telemetry*.jsonl
+archive/legacy_root/bosch_catalog.db
+archive/legacy_root/*telemetry*.jsonl
+
+# Local secrets
+.env
+.env.*
+!.env.example
+**/.streamlit/secrets.toml
+
+# Historical snapshots and assignment working notes stay local
+/archive/
+/framework/archive/
+/assignment.md
+/learnings.md
+/proposed_plan.md
+/csv_spotcheck.md
+/bosch_product_catalog_mock.csv
