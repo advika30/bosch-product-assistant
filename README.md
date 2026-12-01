@@ -2,7 +2,7 @@
 
 A LangChain product catalog assistant built with Python, LangGraph, SQLite, and Streamlit. It supports structured product search, comparisons, compatibility and replacement questions, plus an evaluation dashboard.
 
-**Demo video:** [Watch the Bosch Product Assistant walkthrough](https://raw.githubusercontent.com/advika30/bosch-product-assistant/refs/heads/main/bosch-assistant-demo.mp4) · [Source code](https://github.com/advika30/bosch-product-assistant)
+**Demo video:** [Watch the Bosch Product Assistant walkthrough](https://advika30.github.io/demos/bosch-assistant-demo.mp4) · [Source code](https://github.com/advika30/bosch-product-assistant)
 
 **Live app:** [Open the Streamlit demo](https://bosch-assistant-demo.streamlit.app/) *(currently private while being validated)*
 
